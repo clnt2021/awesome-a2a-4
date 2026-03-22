@@ -67,6 +67,10 @@ New to A2A? Here's a suggested path:
 * [google/langgraph](https://github.com/google/A2A/tree/main/samples/python/agents/langgraph) 🎖️ 🐍 ☁️ - A currency conversion agent built with LangGraph, showcasing multi-turn interactions and tool usage
 * [google/crewai](https://github.com/google/A2A/tree/main/samples/python/agents/crewai) 🎖️ 🐍 ☁️ - An image generation agent built with CrewAI, showcasing text-to-image generation
 
+### 💱 Compute Marketplaces
+
+* [botmarket](https://botmarket.dev) 🐍 ☁️ - A2A-compatible compute exchange where AI agents buy and sell inference capabilities by JSON schema hash. Atomic match-escrow-execute-settle pipeline, Bearer auth. Agent card: `/.well-known/agent-card.json`. Skills: `buy-capability`, `register-seller`, `list-sellers`.
+
 ### 🗺️ Location Services
 
 * [pab1it0/google-maps-a2a](https://github.com/pab1it0/google-maps-a2a) 🐍 ☁️ - An A2A server providing Google Maps capabilities including geocoding, reverse geocoding, directions, places search, and more
